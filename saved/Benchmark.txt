@@ -1,0 +1,4 @@
+Setup   (average running time over   10 runs): 66.437 seconds
+Extract (average running time over  100 runs):  1.752 seconds
+Encrypt (average running time over 1000 runs):  0.020 seconds
+Decrypt (average running time over 1000 runs):  0.015 seconds
